@@ -1,1 +1,5 @@
-Ini requirements
+EasyBuilder Pro
+STEP-7 Micro-WIN SMART
+Modbus Poll
+
+link: https://drive.google.com/file/d/1wAy9w-l-cQXuyUERqXw_S8AGgCfK6boQ/view?usp=sharing
